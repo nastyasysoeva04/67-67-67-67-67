@@ -47,4 +47,5 @@
 
 ## Контакты
 
-Telegram | Email | Резюме | Portfolio
+Telegram | Email 
+@Anaastaasiaaaaa| nastyasysoeva04@mail.ru
